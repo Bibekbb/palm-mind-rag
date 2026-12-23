@@ -1,0 +1,7 @@
+Palm Mind AI is a document-powered conversational RAG system.
+
+The system uses FastAPI for backend APIs, OpenAI embeddings for semantic representation, Qdrant for vector storage, PostgreSQL for document metadata, and Redis for conversational memory.
+
+Retrieval Augmented Generation allows the system to retrieve relevant document chunks and use them as context when answering user questions.
+
+The embedding model is text-embedding-3-small and the chat model is gpt-4o-mini.

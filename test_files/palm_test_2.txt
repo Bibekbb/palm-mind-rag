@@ -1,0 +1,5 @@
+Machine Learning is a branch of Artificial Intelligence.
+It enables computers to learn patterns from data.
+Deep Learning uses neural networks with multiple layers.
+Retrieval Augmented Generation combines information retrieval with language generation.
+Vector databases store embeddings and enable semantic similarity search.
