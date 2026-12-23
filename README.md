@@ -113,8 +113,6 @@ palm-mind-rag/
 │   │   ├── memory.py
 │   │   ├── rag.py
 │   │   └── vector_store.py
-│   ├── utils/
-│   │   └── exceptions.py
 │   ├── config.py
 │   └── main.py
 ├── migrations/
